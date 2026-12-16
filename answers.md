@@ -91,5 +91,4 @@ Step 3 changed `leoShows` because `splice` mutates the existing array by replaci
 
 
 
-
-Learning concept
+Created a new branch name called alpha 
