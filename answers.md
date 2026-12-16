@@ -92,4 +92,4 @@ Step 3 changed `leoShows` because `splice` mutates the existing array by replaci
 
 
 
-removed previous line for recheck
+Learning concept
